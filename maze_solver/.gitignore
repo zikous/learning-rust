@@ -1,0 +1,40 @@
+# Rust / Cargo
+/target/
+**/*.rs.bk
+
+# Generated artifacts
+**/*.rlib
+**/*.rmeta
+
+# If you use a Cargo registry mirror/cache
+.cargo/
+
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+*.pdb
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*~
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment files
+.env
+
+# Logs
+*.log
+
+# Coverage
+coverage/
+
+# Ignore build scripts' output (optional)
+build/
